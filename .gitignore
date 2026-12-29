@@ -1,0 +1,49 @@
+*.pyc
+.DS_Store
+.gradle
+.idea/gradle_extensions.xml
+.idea/libraries/Gradle__*.xml
+.idea/shelf
+.idea/usage.statistics.xml
+.idea/workspace.xml
+/android
+/config
+/out
+/python/helpers/.idea
+/system
+/test-config
+/test-system
+build/dependencies/.gradle
+build/dependencies/build
+edu/dependencies/.gradle
+edu/dependencies/build
+stale_outputs_checked
+
+# Build
+build/
+out/
+
+# Gradle
+.gradle/
+.gradle
+gradle/
+gradle*
+.gradletasknamecache
+
+# IDE
+*.iml
+.idea/
+*.log
+
+# OS
+.DS_Store
+
+generated
+
+/data/poplavok.mv.db
+
+poplavok_db*
+
+# Terminalia: development certificates and keys, and recordings
+/dev/
+/recordings/
